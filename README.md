@@ -1,4 +1,4 @@
-# Walkometer
+# Walkometer-tests
 
 Walkometer is a one-page timer for dog walks. Pick a walking goal in hours and minutes, then select **Start Walkometer**. If both wheels are at zero, stay on the time picker.
 
