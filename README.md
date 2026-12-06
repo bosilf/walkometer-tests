@@ -20,4 +20,3 @@ npm test
 The tests live in [__test__](__test__) and expect the five default exports in a root `components` folder, using the props shown in each test. This repo leaves those components out on purpose, so Vitest reports missing imports until they are built.
 
 There are 20 unit tests and 4 integration tests. The integration suite checks start, zero duration, reset and pause/resume.
-# walkometer-tests
